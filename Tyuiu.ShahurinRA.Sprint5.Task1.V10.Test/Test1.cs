@@ -7,6 +7,8 @@ public sealed class Test1
     public void Calculation_ReturnsExpectedResult()
     {
         string path = new DataService().SaveToFileTextData(-5, 5);
-        Assert.AreEqual(12, File.ReadAllLines(path).Length);
+        CollectionAssert.AreEqual(
+            new[] { "28,05", "22,27", "17,01", "12,35", "7,51", "0", "1,62", "-7,03", "-12,99", "-17,55", "-21,43" },
+            File.ReadAllLines(path));
     }
 }

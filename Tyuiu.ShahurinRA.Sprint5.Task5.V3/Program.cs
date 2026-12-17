@@ -12,7 +12,7 @@ internal class Program
         Console.WriteLine("***************************************************************************");
         string path = CopyInputToTemp("InPutDataFileTask5V3.txt");
         double result = new DataService().LoadFromDataFile(path);
-        Console.WriteLine("Сумма чисел: " + result.ToString("F3", CultureInfo.InvariantCulture));
+        Console.WriteLine("Сумма целых чисел: " + result.ToString("F1", CultureInfo.InvariantCulture));
     }
     private static string CopyInputToTemp(string fileName)
     {

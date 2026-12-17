@@ -7,8 +7,8 @@ public sealed class Test1
     public void Calculation_ReturnsExpectedResult()
     {
         string path = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N") + ".txt");
-        File.WriteAllText(path, "1 2.125 -3 4.5");
-        Assert.AreEqual(4.625, new DataService().LoadFromDataFile(path), 1e-12);
+        File.WriteAllText(path, "1 2.125 -3 4.5 10");
+        Assert.AreEqual(8.0, new DataService().LoadFromDataFile(path), 1e-12);
         File.Delete(path);
     }
 }
